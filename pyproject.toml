@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "retail-analytics-etl"
+version = "1.0.0"
+description = "Reproducible retail data pipeline with quality checks and SQL reporting"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2,<3"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+[project.scripts]
+retail-etl = "retail_etl.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
