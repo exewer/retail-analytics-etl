@@ -105,7 +105,3 @@ See [architecture notes](docs/architecture.md) and [Power BI integration](docs/p
 ## Scope and limitations
 
 This is a local batch-processing demonstration, not a production service. Full refresh assumes the source contains the complete snapshot. Reports and rejected CSV files are not committed atomically with the database. Concurrent writers, incremental ingestion, monitoring and cloud deployment are outside the current scope. Power BI integration is documented; no PBIX file is included.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
